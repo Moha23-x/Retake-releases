@@ -25,7 +25,7 @@
 
 Windows may show "Windows protected your PC" the first time, because the app is new and not signed yet. Click **More info**, then **Run anyway**.
 
-Retake updates itself. When a new version is out, it tells you, and you install it from **Settings → General → Updates** with one click.
+Retake updates itself. When a new version is out, it tells you, and you install it from **Updates** with one click.
 
 ## Features
 
